@@ -23,10 +23,10 @@ El objetivo de esta práctica es desarrollar una aplicación Android interactiva
 
 ## Tecnologías utilizadas
 
-- Android Studio [file:2].
-- Kotlin o Java para la lógica de la aplicación [file:2].
-- XML para los layouts [file:2].
-- Recursos multimedia: imágenes y sonidos [file:2].
+- Android Studio .
+- Kotlin o Java para la lógica de la aplicación .
+- XML para los layouts .
+- Recursos multimedia: imágenes y sonidos .
 
 ## Estructura del proyecto
 
